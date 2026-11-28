@@ -1,0 +1,8 @@
+{
+  "name": "juzoor-app",
+  "version": "5.0.0",
+  "description": "Juzoor - Offline Android Decompiler",
+  "scripts": {
+    "build": "echo \"Android Project - Build via Gradle\""
+  }
+}
